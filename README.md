@@ -178,7 +178,7 @@ The imported first example launches ten GPU threads; expect one CPU greeting and
 Login and discover CUDA modules:
 
 ```bash
-ssh username@cluster-login-node
+ssh username@cluster-login-node -p 4422
 module avail cuda
 module load cuda
 nvcc --version
